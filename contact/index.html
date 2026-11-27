@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en-CA" data-root="..">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact | ARJTECH | Start a Conversation</title>
+  <meta name="description" content="Contact ARJTECH INC. to discuss Zero Trust security architecture, firewall modernization, Azure hybrid cloud networking, or managed IT services.">
+  <link rel="icon" type="image/png" href="../assets/logo.png">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="../">
+      <img src="../assets/logo.png" width="40" height="40" alt="ARJTECH logo">ARJTECH
+    </a>
+    <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav id="main-nav" class="main-nav" aria-label="Primary navigation">
+      <a href="../services/">Services</a>
+      <a href="../about/">About</a>
+      <a href="../careers/">Careers</a>
+      <a href="../applications/">Applications</a>
+      <a href="../privacy/">Privacy</a>
+      <a class="btn" href="../contact/">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero hero-sub">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="../">Home</a> <span>/</span> <span>Contact</span></div>
+    <p class="eyebrow">Contact ARJTECH</p>
+    <h1>Let&rsquo;s talk about your environment</h1>
+    <p>Tell us what you&rsquo;re working on and we&rsquo;ll suggest where to start. For career inquiries, please use our <a href="../applications/" style="color:#b8e8f6">Applications page</a>.</p>
+  </div>
+</section>
+
+<section id="contact" class="soft">
+  <div class="wrap">
+    <form id="cf" class="form-card">
+      <h2 style="margin-top:0">Request a Consultation</h2>
+      <p class="muted" style="margin-top:0">Fields marked with <strong style="color:#d33">*</strong> are required.</p>
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+      <div class="row">
+        <div>
+          <label for="cf-first">First Name <b>*</b></label>
+          <input id="cf-first" name="firstName" required autocomplete="given-name">
+        </div>
+        <div>
+          <label for="cf-last">Last Name <b>*</b></label>
+          <input id="cf-last" name="lastName" required autocomplete="family-name">
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label for="cf-org">Business / Organization <b>*</b></label>
+          <input id="cf-org" name="organization" required autocomplete="organization">
+        </div>
+        <div>
+          <label for="cf-email">Business Email <b>*</b></label>
+          <input id="cf-email" type="email" name="email" required autocomplete="email">
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label for="cf-phone">Phone <b>*</b></label>
+          <input id="cf-phone" type="tel" name="phone" required autocomplete="tel">
+        </div>
+        <div>
+          <label for="cf-loc">City / Location <b>*</b></label>
+          <input id="cf-loc" name="location" required>
+        </div>
+      </div>
+
+      <label for="cf-service">Service Needed <b>*</b></label>
+      <select id="cf-service" name="service" required>
+        <option value="">-- Select a Service --</option>
+        <option>Zero Trust &amp; Security Architecture</option>
+        <option>Firewall &amp; Perimeter Security</option>
+        <option>Hybrid Cloud &amp; Azure Networking</option>
+        <option>Datacenter &amp; WAN Modernization</option>
+        <option>Architecture Documentation &amp; Governance</option>
+        <option>Fractional Architect</option>
+        <option>Partner / Subcontract</option>
+        <option>Other</option>
+      </select>
+
+      <div class="row">
+        <div>
+          <label for="cf-emp">Number of Employees</label>
+          <select id="cf-emp" name="employees">
+            <option value="">-- Select Size --</option>
+            <option>1-10</option>
+            <option>11-50</option>
+            <option>51-200</option>
+            <option>201-1,000</option>
+            <option>1,000+</option>
+          </select>
+        </div>
+        <div>
+          <label for="cf-type">Type of Request</label>
+          <select id="cf-type" name="requestType">
+            <option value="">-- Select Type --</option>
+            <option>Consultation</option>
+            <option>Assessment or review</option>
+            <option>Project quote</option>
+            <option>Partnership</option>
+            <option>General question</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label>Preferred Contact Method</label>
+          <div class="radios">
+            <label><input type="radio" name="contactMethod" value="Email"> Email</label>
+            <label><input type="radio" name="contactMethod" value="Phone"> Phone</label>
+          </div>
+        </div>
+        <div>
+          <label for="cf-src">How did you hear about us?</label>
+          <select id="cf-src" name="source">
+            <option value="">-- Select Source --</option>
+            <option>LinkedIn</option>
+            <option>Google search</option>
+            <option>Referral</option>
+            <option>Partner / reseller</option>
+            <option>Event</option>
+            <option>Other</option>
+          </select>
+        </div>
+      </div>
+
+      <label for="cf-msg">Tell us about your requirements <b>*</b></label>
+      <textarea id="cf-msg" name="message" required></textarea>
+
+      <label class="agree">
+        <input type="checkbox" name="consent" value="Yes" required>
+        <span>I agree that ARJTECH may contact me regarding this inquiry and process my submission in accordance with the <a href="../privacy/">Privacy Policy</a>. <b>*</b></span>
+      </label>
+
+      <button type="submit">Request a Consultation</button>
+      <div id="cfmsg" class="msg" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>ARJTECH INC.</h4>
+        <p>Security, network, and hybrid cloud architecture for regulated and mission-critical environments. Serving the Calgary Metropolitan Area and clients across Canada.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="../">Home</a></li>
+          <li><a href="../services/">Services</a></li>
+          <li><a href="../about/">About</a></li>
+          <li><a href="../careers/">Careers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="../applications/">Job Applications</a></li>
+          <li><a href="../contact/">Contact</a></li>
+          <li><a href="../privacy/">Privacy Policy</a></li>
+          <li><a href="https://www.linkedin.com/company/arjtech/" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2026 ARJTECH INC. &middot; A federally incorporated Canadian company</div>
+      <div>Calgary Metropolitan Area, Alberta &middot; Canada</div>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/site.js"></script>
+<script src="../assets/contact.js"></script>
+</body>
+</html>

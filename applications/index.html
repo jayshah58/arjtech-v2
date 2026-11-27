@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en-CA" data-root="..">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Applications | Careers | ARJTECH</title>
+  <meta name="description" content="Submit your job application and resume (PDF or DOCX) for open and anticipated cybersecurity, cloud, and infrastructure roles at ARJTECH INC.">
+  <link rel="icon" type="image/png" href="../assets/logo.png">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="../">
+      <img src="../assets/logo.png" width="40" height="40" alt="ARJTECH logo">ARJTECH
+    </a>
+    <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav id="main-nav" class="main-nav" aria-label="Primary navigation">
+      <a href="../services/">Services</a>
+      <a href="../about/">About</a>
+      <a href="../careers/">Careers</a>
+      <a href="../applications/" class="active">Applications</a>
+      <a href="../privacy/">Privacy</a>
+      <a class="btn" href="../contact/">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero hero-sub">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="../">Home</a> <span>/</span> <a href="../careers/">Careers</a> <span>/</span> <span>Applications</span></div>
+    <p class="eyebrow">Careers Application</p>
+    <h1>Apply to ARJTECH</h1>
+    <p>Submit your candidate information and resume for an active or anticipated opportunity, or submit a general application for future openings.</p>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap">
+    <div class="form-card">
+      <h2 style="margin-top:0">Candidate Application Form</h2>
+      <p class="muted" style="margin-top:0">Fields marked with <strong style="color:#d33">*</strong> are required. Please review our <a href="../privacy/">Privacy Policy</a> before submitting your resume.</p>
+
+      <div id="role-prefill-banner" class="msg show success" style="display:none;margin-bottom:18px"></div>
+
+      <form id="app-form" enctype="multipart/form-data">
+        <input class="hp" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" id="role-title-hidden" name="roleTitle" value="">
+
+        <label for="role-select">Position Applied For <b>*</b></label>
+        <select id="role-select" name="roleSlug" required>
+          <option value="">-- Select a Position --</option>
+          <option value="role-1">Security Service Delivery Lead (Anticipated Opportunity)</option>
+          <option value="role-2">Senior Security &amp; Infrastructure Engineer (Anticipated Opportunity)</option>
+          <option value="general">General Application / Future Opportunities</option>
+        </select>
+
+        <div class="row">
+          <div>
+            <label for="first-name">First Name <b>*</b></label>
+            <input id="first-name" name="firstName" required autocomplete="given-name">
+          </div>
+          <div>
+            <label for="last-name">Last Name <b>*</b></label>
+            <input id="last-name" name="lastName" required autocomplete="family-name">
+          </div>
+        </div>
+
+        <div class="row">
+          <div>
+            <label for="app-email">Email Address <b>*</b></label>
+            <input id="app-email" type="email" name="email" required autocomplete="email">
+          </div>
+          <div>
+            <label for="app-phone">Phone Number <b>*</b></label>
+            <input id="app-phone" type="tel" name="phone" required autocomplete="tel">
+          </div>
+        </div>
+
+        <div class="row">
+          <div>
+            <label for="app-location">City / Province <b>*</b></label>
+            <input id="app-location" name="location" placeholder="e.g. Calgary, AB" required>
+          </div>
+          <div>
+            <label for="app-linkedin">LinkedIn Profile or Portfolio URL</label>
+            <input id="app-linkedin" type="url" name="linkedin" placeholder="https://www.linkedin.com/in/...">
+          </div>
+        </div>
+
+        <div class="row">
+          <div>
+            <label for="work-auth">Authorized to Work in Canada? <b>*</b></label>
+            <select id="work-auth" name="workAuthorization" required>
+              <option value="">-- Select Option --</option>
+              <option value="Yes - Canadian Citizen or Permanent Resident">Yes &mdash; Canadian Citizen or Permanent Resident</option>
+              <option value="Yes - Valid Open Work Permit">Yes &mdash; Valid Work Permit</option>
+              <option value="No - Sponsorship Required">No &mdash; Sponsorship Required</option>
+            </select>
+          </div>
+          <div>
+            <label for="availability">Earliest Availability</label>
+            <select id="availability" name="availability">
+              <option value="">-- Select Availability --</option>
+              <option value="Immediate">Immediate</option>
+              <option value="2 weeks notice">2 weeks&rsquo; notice</option>
+              <option value="1 month notice">1 month notice</option>
+              <option value="Flexible / Exploring">Flexible / Exploring</option>
+            </select>
+          </div>
+        </div>
+
+        <label for="resume-input">Resume / CV (PDF or DOCX) <b>*</b></label>
+        <input id="resume-input" type="file" name="resume" accept=".pdf,.docx,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document" required>
+        <div id="resume-meta" class="form-help">Accepted formats: PDF or DOCX (max 10 MB). Please omit unnecessary sensitive personal identifiers (such as SIN, date of birth, or banking details).</div>
+
+        <label for="cover-notes">Relevant Experience / Cover Note <b>*</b></label>
+        <textarea id="cover-notes" name="notes" required placeholder="Briefly share your relevant cybersecurity, infrastructure, cloud, or service-delivery experience."></textarea>
+
+        <div class="notice-box" style="margin-top:20px">
+          <h4>Applicant Privacy Notice</h4>
+          <p>By submitting an application, you acknowledge that ARJTECH INC. will collect and use the personal information and resume you provide for recruitment and employment-related purposes, including evaluating your qualifications, communicating with you regarding your application, and maintaining recruitment records. Candidate information may be stored using business systems used by ARJTECH for recruitment administration, with access limited to authorized individuals. Read our full <a href="../privacy/">Privacy Policy</a>.</p>
+        </div>
+
+        <label class="agree">
+          <input type="checkbox" name="privacyConsent" value="Yes" required>
+          <span>I have read the Applicant Privacy Notice and <a href="../privacy/">Privacy Policy</a> and consent to ARJTECH INC. collecting and processing my application data for recruitment purposes. <b>*</b></span>
+        </label>
+
+        <button type="submit">Submit Application</button>
+        <div id="app-msg" class="msg" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>ARJTECH INC.</h4>
+        <p>Security, network, and hybrid cloud architecture for regulated and mission-critical environments. Serving the Calgary Metropolitan Area and clients across Canada.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="../">Home</a></li>
+          <li><a href="../services/">Services</a></li>
+          <li><a href="../about/">About</a></li>
+          <li><a href="../careers/">Careers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="../applications/">Job Applications</a></li>
+          <li><a href="../contact/">Contact</a></li>
+          <li><a href="../privacy/">Privacy Policy</a></li>
+          <li><a href="https://www.linkedin.com/company/arjtech/" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2026 ARJTECH INC. &middot; A federally incorporated Canadian company</div>
+      <div>Calgary Metropolitan Area, Alberta &middot; Canada</div>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/site.js"></script>
+<script src="../assets/applications.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+name: Rebuild Career Roles from CMS
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "content/roles/**"
+      - "scripts/build_roles.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-roles:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build roles JSON and static role pages
+        run: python scripts/build_roles.py
+
+      - name: Commit generated role files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/roles.json careers/
+          if git diff --cached --quiet; then
+            echo "No role changes to commit."
+          else
+            git commit -m "chore(cms): rebuild career roles from content/roles [skip ci]"
+            git push
+          fi
