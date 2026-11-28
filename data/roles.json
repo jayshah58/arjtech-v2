@@ -33,23 +33,6 @@
       "responsibilities_html": "<h4>Cybersecurity Implementation &amp; Integration</h4>\n<ul><li>Implement and configure enterprise cybersecurity solutions and integrations.</li><li>Configure security agents, connectors, APIs, and telemetry sources.</li><li>Validate security telemetry and identify integration or coverage gaps.</li><li>Support initial detection tuning and production-readiness activities.</li><li>Configure and test security-response integrations and workflows.</li><li>Support ITSM and security-workflow integrations.</li><li>Troubleshoot security-platform and integration issues.</li></ul>\n<h4>Microsoft Security</h4>\n<ul><li>Support Microsoft Defender XDR and related security capabilities.</li><li>Support Microsoft Defender for Endpoint.</li><li>Support Microsoft Sentinel integrations and telemetry.</li><li>Support Microsoft Entra ID and Active Directory security integrations.</li><li>Assist with Microsoft 365 security technologies and workflows.</li><li>Troubleshoot Microsoft security telemetry, connectivity, and integration issues.</li></ul>\n<h4>Network &amp; Infrastructure Security</h4>\n<ul><li>Support integration of firewall and network-security telemetry.</li><li>Troubleshoot Syslog, CEF, APIs, and related security-data integrations.</li><li>Support Fortinet security infrastructure integrations, including FortiGate and related technologies.</li><li>Assist with security-control integrations and response workflows.</li><li>Troubleshoot network connectivity associated with security tools and platforms.</li></ul>\n<h4>Security Incident &amp; Technical Remediation</h4>\n<ul><li>Support technical investigation and remediation of security incidents escalated by MDR/SOC partners.</li><li>Troubleshoot compromised endpoint and infrastructure issues.</li><li>Assist with endpoint, identity, and network containment activities.</li><li>Validate technical remediation activities.</li><li>Coordinate complex technical issues with vendors and specialist resources.</li><li>Support post-incident technical improvements.</li></ul>\n<h4>Documentation &amp; Knowledge Transfer</h4>\n<ul><li>Develop and maintain technical runbooks and standard operating procedures.</li><li>Maintain architecture and integration documentation.</li><li>Document configurations, dependencies, and troubleshooting procedures.</li><li>Support implementation documentation and knowledge transfer.</li><li>Participate in client technical discussions and training activities when appropriate.</li></ul>",
       "qualifications_html": "<h4>Required Qualifications</h4>\n<ul><li>5+ years of enterprise security, infrastructure, or security-engineering experience.</li><li>Strong understanding of endpoint, identity, and network security.</li><li>Experience troubleshooting complex enterprise infrastructure and security issues.</li><li>Understanding of security monitoring, logging, and SIEM concepts.</li><li>Microsoft Windows Server and endpoint experience.</li><li>Microsoft Entra ID and Active Directory knowledge.</li><li>Strong networking fundamentals.</li><li>Experience working with APIs, Syslog, CEF, or other system integrations.</li><li>Strong technical documentation skills.</li><li>Ability to independently troubleshoot and resolve technical problems.</li></ul>\n<h4>Strong Assets</h4>\n<ul><li>Microsoft Defender XDR.</li><li>Microsoft Defender for Endpoint.</li><li>Microsoft Sentinel.</li><li>Microsoft Defender for Office 365.</li><li>Microsoft Intune and Microsoft Azure.</li><li>Fortinet FortiGate, FortiAnalyzer, and FortiWeb.</li><li>MDR/XDR platforms and SIEM/log-management technologies.</li><li>Incident-response experience.</li><li>Relevant Microsoft, Azure, Fortinet, or cybersecurity certifications.</li></ul>",
       "source_file": "role-2.md"
-    },
-    {
-      "slug": "role-3",
-      "title": "TEST ROLE",
-      "status": "Anticipated Opportunity",
-      "active": true,
-      "order": 3,
-      "location": "Remote - Canada",
-      "preference": "Alberta-based candidates preferred",
-      "employment_type": "Full-Time",
-      "compensation": "",
-      "travel": "Occasional client-site travel may be required",
-      "summary": "ABC\nABC",
-      "description_html": "<p>TEST</p>",
-      "responsibilities_html": "<p>|+</p>",
-      "qualifications_html": "<p>|+</p>",
-      "source_file": "role-3.md"
     }
   ]
 }
