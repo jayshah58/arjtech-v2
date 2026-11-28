@@ -257,7 +257,6 @@ def render_role_page(role: dict) -> str:
       <a href="../../services/">Services</a>
       <a href="../../about/">About</a>
       <a href="../../careers/" class="active">Careers</a>
-      <a href="../../applications/">Applications</a>
       <a href="../../privacy/">Privacy</a>
       <a class="btn" href="../../contact/">Contact</a>
     </nav>
@@ -337,7 +336,6 @@ def render_role_page(role: dict) -> str:
       <div>
         <h4>Connect</h4>
         <ul>
-          <li><a href="../../applications/">Job Applications</a></li>
           <li><a href="../../contact/">Contact</a></li>
           <li><a href="../../privacy/">Privacy Policy</a></li>
           <li><a href="https://www.linkedin.com/company/arjtech/" target="_blank" rel="noopener">LinkedIn</a></li>

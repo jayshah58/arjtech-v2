@@ -1,4 +1,14 @@
 (function () {
+  // -------------------------------------------------------------------------
+  // GUARD: Redirect to /careers/ if opened without a ?role= parameter.
+  // Works with any base path (GitHub Pages /arjtech-v2/ or www.arjtech.ca/).
+  // -------------------------------------------------------------------------
+  var _roleParam = new URLSearchParams(window.location.search).get('role');
+  if (!_roleParam || !_roleParam.trim()) {
+    window.location.replace('../careers/');
+    return; // stop all further execution on this page
+  }
+
   /**
    * =========================================================================
    * APPLICATION FORM ENDPOINT CONFIGURATION (FORMSPREE OR WEB3FORMS)
